@@ -1,0 +1,291 @@
+<html>
+
+    <head>
+        <title>Main Page</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="main.css">
+        <script src="main.js" defer></script>
+    </head>
+
+    <body>
+
+        <!-- Navigation Section -->
+        <nav class="main-nav">
+            <h2><u>Usual App</u></h2>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="help.html">Help</a></li>
+                <li><a href="main.html">Main</a></li>
+            </ul>
+        </nav>
+
+        <!-- Student info -->
+        <h2>Fill in as much info as you are able:</h2>
+        <p>Hover over a textbox for extra info.</p>
+        <div id="info-qs">
+            <div class="column">
+                <div class="row">
+                    <label for="un-gpa">Unweighted GPA:</label>
+                    <input id="un-gpa" name="un-gpa" type="number" step="any" min="0" max="4" title="Unweighted GPA on a 4.0 scale.">
+                </div>
+                <div class="row">
+                    <label for="w-gpa">Weighted GPA:</label>
+                    <input id="w-gpa" name="w-gpa" type="number" step="any" min="0" title="Weighted GPA (e.g. 4.3 on a 5.0 scale).">
+                </div>
+                <div class="row">
+                    <label for="sat">SAT score:</label>
+                    <input id="sat" name="sat" type="number" min="400" max="1600" title="Total SAT score, 400 to 1600.">
+                </div>
+                <div class="row">
+                    <label for="act">ACT score:</label>
+                    <input id="act" name="act" type="number" min="1" max="36" title="ACT composite, 1 to 36. Ignored if sat is given.">
+                </div>
+                <div class="row">
+                    <label for="ap"># of AP courses:</label>
+                    <input id="ap" name="ap" type="number" min="0" title="Number of AP courses taken or in progress.">
+                </div>
+            </div>
+            <div class="column">
+                <div class="row">
+                    <label for="rank">Class rank as %:</label>
+                    <input id="rank" name="rank" type="number" min="0" max="100" title="Class rank as a top percentage, e.g. 5 for top 5%.">
+                </div>
+                <div class="row">
+                    <label for="grade">Grade as number:</label>
+                    <select id="grade" name="grade" title="Current grade level. Defaults to 12.">
+                        <option value="" disabled selected hidden>Select an option...</option>
+                        <option value="9">9 - Freshman</option>
+                        <option value="10">10 - Sophomore</option>
+                        <option value="11">11 - Junior</option>
+                        <option value="12">12 - Senior</option>
+                    </select>
+                </div>
+                <div class="row">
+                    <label for="homestate">Home state:</label>
+                    <select id="homestate" name="homestate" title="U.S. state/district name, for in-state vs out-of-state at public schools.">
+                        <option value="" disabled selected hidden>Select an option...</option>
+                        <option value="">I don't live in the US.</option>
+                        <option value="AL">Alabama</option>
+                        <option value="AK">Alaska</option>
+                        <option value="AZ">Arizona</option>
+                        <option value="AR">Arkansas</option>
+                        <option value="CA">California</option>
+                        <option value="CO">Colorado</option>
+                        <option value="CT">Connecticut</option>
+                        <option value="DE">Delaware</option>
+                        <option value="DC">District of Columbia</option>
+                        <option value="FL">Florida</option>
+                        <option value="GA">Georgia</option>
+                        <option value="HI">Hawaii</option>
+                        <option value="ID">Idaho</option>
+                        <option value="IL">Illinois</option>
+                        <option value="IN">Indiana</option>
+                        <option value="IA">Iowa</option>
+                        <option value="KS">Kansas</option>
+                        <option value="KY">Kentucky</option>
+                        <option value="LA">Louisiana</option>
+                        <option value="ME">Maine</option>
+                        <option value="MD">Maryland</option>
+                        <option value="MA">Massachusetts</option>
+                        <option value="MI">Michigan</option>
+                        <option value="MN">Minnesota</option>
+                        <option value="MS">Mississippi</option>
+                        <option value="MO">Missouri</option>
+                        <option value="MT">Montana</option>
+                        <option value="NE">Nebraska</option>
+                        <option value="NV">Nevada</option>
+                        <option value="NH">New Hampshire</option>
+                        <option value="NJ">New Jersey</option>
+                        <option value="NM">New Mexico</option>
+                        <option value="NY">New York</option>
+                        <option value="NC">North Carolina</option>
+                        <option value="ND">North Dakota</option>
+                        <option value="OH">Ohio</option>
+                        <option value="OK">Oklahoma</option>
+                        <option value="OR">Oregon</option>
+                        <option value="PA">Pennsylvania</option>
+                        <option value="RI">Rhode Island</option>
+                        <option value="SC">South Carolina</option>
+                        <option value="SD">South Dakota</option>
+                        <option value="TN">Tennessee</option>
+                        <option value="UT">Utah</option>
+                        <option value="VT">Vermont</option>
+                        <option value="VA">Virginia</option>
+                        <option value="WA">Washington</option>
+                        <option value="WV">West Virginia</option>
+                        <option value="WI">Wisconsin</option>
+                        <option value="WY">Wyoming</option>
+                    </select>
+                </div>
+                <div class="row">
+                    <label for="firstgen">Are you a first-generation college student?</label>
+                    <select id="firstgen" name="firstgen">
+                        <option value="" disabled selected hidden>Select an option...</option>
+                        <option value="true">Yes</option>
+                        <option value="false">No</option>
+                    </select>
+                </div>
+                <div class="row" style="justify-content: flex-end;">
+                    <button class="button-7" role="button" id="randomizeInfo" onclick="randomizeInfo(); return false">Randomize Info</button>
+                </div>
+            </div>
+        </div>
+        <hr>
+
+        <!-- Search -->
+        <h2>Now search for schools to see your chances of getting in:</h2>
+        <p>Select up to 20 schools.</p>
+        <div id="search-qs">
+            <!-- Name -->
+            <label for="query">School name:</label>
+            <input id="query" name="query" type="text" title="Any part of a school's name or common nickname.">
+            <!-- State  -->
+             <label for="school-state">State:</label>
+                    <select id="school-state" name="school-state" title="Two letter state code. Leave blank if you don't live in the US.">
+                        <option value="" selected>---</option>
+                        <option value="AL">Alabama</option>
+                        <option value="AK">Alaska</option>
+                        <option value="AZ">Arizona</option>
+                        <option value="AR">Arkansas</option>
+                        <option value="CA">California</option>
+                        <option value="CO">Colorado</option>
+                        <option value="CT">Connecticut</option>
+                        <option value="DE">Delaware</option>
+                        <option value="DC">District of Columbia</option>
+                        <option value="FL">Florida</option>
+                        <option value="GA">Georgia</option>
+                        <option value="HI">Hawaii</option>
+                        <option value="ID">Idaho</option>
+                        <option value="IL">Illinois</option>
+                        <option value="IN">Indiana</option>
+                        <option value="IA">Iowa</option>
+                        <option value="KS">Kansas</option>
+                        <option value="KY">Kentucky</option>
+                        <option value="LA">Louisiana</option>
+                        <option value="ME">Maine</option>
+                        <option value="MD">Maryland</option>
+                        <option value="MA">Massachusetts</option>
+                        <option value="MI">Michigan</option>
+                        <option value="MN">Minnesota</option>
+                        <option value="MS">Mississippi</option>
+                        <option value="MO">Missouri</option>
+                        <option value="MT">Montana</option>
+                        <option value="NE">Nebraska</option>
+                        <option value="NV">Nevada</option>
+                        <option value="NH">New Hampshire</option>
+                        <option value="NJ">New Jersey</option>
+                        <option value="NM">New Mexico</option>
+                        <option value="NY">New York</option>
+                        <option value="NC">North Carolina</option>
+                        <option value="ND">North Dakota</option>
+                        <option value="OH">Ohio</option>
+                        <option value="OK">Oklahoma</option>
+                        <option value="OR">Oregon</option>
+                        <option value="PA">Pennsylvania</option>
+                        <option value="RI">Rhode Island</option>
+                        <option value="SC">South Carolina</option>
+                        <option value="SD">South Dakota</option>
+                        <option value="TN">Tennessee</option>
+                        <option value="UT">Utah</option>
+                        <option value="VT">Vermont</option>
+                        <option value="VA">Virginia</option>
+                        <option value="WA">Washington</option>
+                        <option value="WV">West Virginia</option>
+                        <option value="WI">Wisconsin</option>
+                        <option value="WY">Wyoming</option>
+                    </select>
+            <!-- Type (public or private) -->
+            <label for="type">Type:</label>
+            <select id="type" name="type">
+                <option value="" selected>---</option>
+                <option value="private">Private</option>
+                <option value="public">Public</option>
+            </select>
+            <!-- Min acceptance rate -->
+            <label for="minacc">Mininum acceptance rate:</label>
+            <input id="minacc" name="minacc" type="number" min="0" max="100" title="e.g. enter 50 for 50%">
+            <!-- Max acceptance rate -->
+            <label for="maxacc">Maximum acceptance rate:</label>
+            <input id="maxacc" name="maxacc" type="number" min="0" max="100" title="e.g. enter 50 for 50%">
+
+            <button class="button-7" role="button" id="calculateChances" onclick="searchColleges(); return false">Search!</button>
+        </div>
+
+        <div id="search-container">
+            <table id="search-results">
+                <thead>
+                    <tr>
+                        <th>School</th>
+                        <th>State</th>
+                        <th>Type</th>
+                        <th>Acceptance Rate</th>
+                        <th>SAT 75th Percentile</th>
+                        <th>Add</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+            <p id="table-subtitle">Table only shows maximum 15 rows. To see other schools, refine your search.</p>
+            <button id="hideTable" onclick="hideTable(); return false;">Hide Table</button>
+        </div>
+        <hr>
+
+        <!-- Chances -->
+         <div id="chance-the-wrapper">
+            <h2>Calculate your chances!</h2>
+            <button class="button-7" role="button" id="calculateChances" onclick="calculateChances(); return false">Calculate Chances</button>
+            <table id="chance-table">
+                <thead>
+                    <tr>
+                        <th>School</th>
+                        <th>State</th>
+                        <th>Type</th>
+                        <th>Acceptance Rate</th>
+                        <th>SAT 75th Percentile</th>
+                        <th>Legacy?</th>
+                        <th>Recruited Athlete?</th>
+                        <th>Round</th>
+                        <th>Chance</th>
+                        <th>Verdict</th>
+                        <th>Remove</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+         </div>
+
+         <!-- Additional info table -->
+        <h2 id="info-title">Additional info</h2>
+          <div id="extra-table-wrapper">
+            <table id="extra-info">
+                <thead>
+                    <tr>
+                        <th>School</th>
+                        <th>Chance</th>
+                        <th>City</th>
+                        <th>Setting</th>
+                        <th>Cost to Attend</th>
+                        <th>Net Price after Aid</th>
+                        <th>SAT Middle 50%</th>
+                        <th>ACT Middle 50%</th>
+                        <th>Test Policy</th>
+                        <th>Undergrad Population</th>
+                        <th>Students Applied</th>
+                        <th>Students Admitted</th>
+                        <th>Students Enrolled</th>
+                        <th>Graduation Percent</th>
+                        <th>Median earnings of graduates after 10 years</th>
+                        <th>Year of Data</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+          </div>
+        
+
+    </body>
+
+</html>

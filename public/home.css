@@ -1,0 +1,53 @@
+body {
+    background-color: blanchedalmond;
+    font-family: "Montserrat";
+}
+
+.main-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+    height: 60px;
+    background-color: skyblue;
+}
+
+.main-nav li {
+    display: inline-block;
+    position: relative;
+    padding: 10px;
+}
+
+.main-nav li:hover {
+    background-color: dodgerblue;
+    color: darkblue;
+}
+
+#content-text {
+    display: flex;
+    flex-direction: column;
+}
+
+#content-wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+    align-content: center;
+}
+
+#title {
+    font-size: 96px;
+    margin: 0;
+}
+
+#subtitle {
+    font-size: 56px;
+    margin: 0;
+}
+
+#emoji {
+    font-size: 108px;
+}

@@ -1,0 +1,274 @@
+body {
+    background-color: blanchedalmond;
+    font-family: "Montserrat";
+}
+
+.main-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+    height: 60px;
+    background-color: skyblue;
+}
+
+.main-nav li {
+    display: inline-block;
+    position: relative;
+    padding: 10px;
+}
+
+.main-nav li:hover {
+    background-color: dodgerblue;
+    color: darkblue;
+}
+
+#info-qs {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 15%;
+    margin: 50px 0 50px 0;
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+    gap: 5%;
+    width: 400px;
+    height: 150px;
+    align-content: center;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.row input {
+    flex: 1;
+    min-width: 0;
+}
+
+.row select {
+    flex: 1;
+    min-width: 0;
+}
+
+.row button {
+    align-self: right;
+}
+
+#search-results {
+    display: none;
+    border: 1px solid black;
+    border-collapse: collapse;
+    margin: 20px auto 0px auto;
+    width: 75%;
+}
+
+#search-results th, td {
+    border: 3px double black;
+    padding: 8px;
+}
+
+#search-container {
+    display: none;
+    flex-direction: column;
+}
+
+#table-subtitle {
+    color: dimgray;
+    align-self: center;
+}
+
+#hideTable {
+    width: 100px;
+    align-self: center;
+}
+
+#chance-table {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    border: 1px solid black;
+    border-collapse: collapse;
+    margin: 20px auto 0px auto;
+    width: 75%;
+}
+
+#chance-table th, td {
+    border: 3px double black;
+    padding: 8px;
+}
+
+/* CSS */
+.button-3 {
+  appearance: none;
+  background-color: #2ea44f;
+  border: 1px solid rgba(27, 31, 35, .15);
+  border-radius: 6px;
+  box-shadow: rgba(27, 31, 35, .1) 0 1px 0;
+  box-sizing: border-box;
+  color: #fff;
+  cursor: pointer;
+  display: inline-block;
+  font-family: -apple-system,system-ui,"Segoe UI",Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji";
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  padding: 6px 16px;
+  position: relative;
+  text-align: center;
+  text-decoration: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.button-3:focus:not(:focus-visible):not(.focus-visible) {
+  box-shadow: none;
+  outline: none;
+}
+
+.button-3:hover {
+  background-color: #2c974b;
+}
+
+.button-3:focus {
+  box-shadow: rgba(46, 164, 79, .4) 0 0 0 3px;
+  outline: none;
+}
+
+.button-3:disabled {
+  background-color: #94d3a2;
+  border-color: rgba(27, 31, 35, .1);
+  color: rgba(255, 255, 255, .8);
+  cursor: default;
+}
+
+.button-3:active {
+  background-color: #298e46;
+  box-shadow: rgba(20, 70, 32, .2) 0 1px 0 inset;
+}
+
+
+.button-44 {
+  background: #e62143;
+  border-radius: 11px;
+  box-sizing: border-box;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  font-family: Mija,-apple-system,BlinkMacSystemFont,Roboto,"Roboto Slab","Droid Serif","Segoe UI",system-ui,Arial,sans-serif;
+  font-size: 1.15em;
+  font-weight: 700;
+  justify-content: center;
+  line-height: 33.4929px;
+  padding: .8em 1em;
+  text-align: center;
+  text-decoration: none;
+  text-decoration-skip-ink: auto;
+  text-shadow: rgba(0, 0, 0, .3) 1px 1px 1px;
+  text-underline-offset: 1px;
+  transition: all .2s ease-in-out;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  width: 100%;
+  word-break: break-word;
+  border: 0;
+}
+
+.button-44:active,
+.button-44:focus {
+  border-bottom-style: none;
+  border-color: #dadada;
+  box-shadow: rgba(0, 0, 0, .3) 0 3px 3px inset;
+  outline: 0;
+}
+
+.button-44:hover {
+  border-bottom-style: none;
+  border-color: #dadada;
+}
+
+#extra-info {
+    display: none;
+    border: 1px solid black;
+    border-collapse: separate; 
+    border-spacing: 0;
+}
+
+#extra-info th, td {
+    border-bottom: 1px solid black;
+    border-right: 1px solid black;
+    white-space: nowrap; 
+    padding: 8px;
+}
+
+#extra-info th:first-child,
+td:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 1; 
+    background-color: azure;
+    border-right: 2px solid black;
+}
+
+#extra-table-wrapper {
+    display: none;
+    width: 100%;
+    overflow-x: auto;
+    margin: 0px auto 100px auto;
+}
+
+#info-title {
+    display: none;
+}
+
+table {background-color: white;}
+
+.button-7 {
+  background-color: #0095ff;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  box-shadow: rgba(255, 255, 255, .4) 0 1px 0 0 inset;
+  box-sizing: border-box;
+  color: #fff;
+  cursor: pointer;
+  display: inline-block;
+  font-family: -apple-system,system-ui,"Segoe UI","Liberation Sans",sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.15385;
+  margin: 0;
+  outline: none;
+  padding: 8px .8em;
+  position: relative;
+  text-align: center;
+  text-decoration: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  vertical-align: baseline;
+  white-space: nowrap;
+}
+
+.button-7:hover,
+.button-7:focus {
+  background-color: #07c;
+}
+
+.button-7:focus {
+  box-shadow: 0 0 0 4px rgba(0, 149, 255, .15);
+}
+
+.button-7:active {
+  background-color: #0064bd;
+  box-shadow: none;
+}
