@@ -3,6 +3,7 @@ const supabaseClient = require('@supabase/supabase-js');
 const dotenv = require('dotenv');
 const app = express();
 const port = 3000;
+const {isValidStateAbbreviation} = require("usa-state-validator");
 dotenv.config();
 
 app.listen(port, () => {
@@ -20,3 +21,7 @@ app.get('/', (req, res) => {
     res.sendFile('public/about.html', {root: __dirname})
     res.sendFile('public/main.html', {root: __dirname})
 })
+
+app.get("/api/validate-state", (req, res) => {
+  res.json({ valid: isValidStateAbbreviation(req.query.state) });
+});

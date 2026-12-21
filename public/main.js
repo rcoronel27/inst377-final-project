@@ -1,4 +1,3 @@
-const {isValidStateAbbreviation} = require("usa-state-validator");
 let id = 1;
 
 function randomizeInfo() {
@@ -9,7 +8,6 @@ function randomizeInfo() {
     document.getElementById("ap").value = (Math.floor(Math.random() * (14 - 0 + 1)) + 0);
     document.getElementById("rank").value = (Math.floor(Math.random() * (100 - 0 + 1)) + 0);
     document.getElementById("grade").value = (Math.floor(Math.random() * (12 - 9 + 1)) + 9);
-    document.getElementById("homestate").value = homestate.options[Math.floor(Math.random() * homestate.options.length)].value;
 }
 
 async function searchColleges() {
@@ -178,6 +176,7 @@ async function calculateChances() {
 
     const gpa = document.getElementById("un-gpa").value;
     const weightedGpa = document.getElementById("w-gpa").value;
+    const homeState = document.getElementById("homestate").value;
     const tbody = document.querySelector("#chance-table tbody");
 
     if(gpa == "" && weightedGpa == "") {
@@ -187,6 +186,12 @@ async function calculateChances() {
     if(tbody.rows.length == 0) {
         alert("Please select a school first.");
         return;
+    }
+    const r = await fetch(`/api/validate-state?state=${encodeURIComponent(homeState)}`);
+    const { valid } = await r.json();
+    if (!valid) {
+    alert("Please enter a valid US state abbreviation.");
+    return;
     }
 
 
@@ -199,7 +204,6 @@ async function calculateChances() {
     const apCourses = document.getElementById("ap").value;
     const classRankPercent = document.getElementById("rank").value;
     const grade = document.getElementById("grade").value;
-    const homeState = document.getElementById("homestate").value;
     const firstGen = (document.getElementById("firstgen").value === "true");
 
     for (const row of tbody.rows) {

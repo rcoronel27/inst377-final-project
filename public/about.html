@@ -5,6 +5,10 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+        />
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
         <link rel="stylesheet" href="about.css">
         <script src="about.js" defer></script>
     </head>
@@ -24,8 +28,29 @@
         <div id="content-wrapper">
             <div id="content-text">
                 <p id="title"><b><u>Hi! My name is Raphael Coronel.</u></b></p>
-                <p id="subtitle">I'm currently a student at the University of Maryland, College Park, and I created this website for a final project for INST 377 (Dynamic Web Applications). I remember the decision paralysis I felt when  was applying to college, so I hope this tool can help you avoid that fate for yourself :)</p>
+                <p id="subtitle">I'm currently a student at the University of Maryland, College Park, and I created this website for a final project for INST 377 (Dynamic Web Applications). I remember the decision paralysis I felt when I was applying to college, hoping I was making the right decision. Now as a senior about to graduate, I am confident I made the right decision, and I hope this tool can help you make your own right decision :)</p>
             </div>
+        </div>
+
+        <!-- Carousel -->
+        <!-- Slider main container -->
+        <div class="swiper">
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper">
+                <!-- Slides -->
+                <div class="swiper-slide" id="slide-1"><img src="https://t3.ftcdn.net/jpg/00/35/78/62/360_F_35786259_vnXUQzSEbeZsRS6eQBzMsVxVPxMAFUT0.jpg" alt="Graduates throwing their caps"></div>
+                <div class="swiper-slide" id="slide-2"><img src="https://img.magnific.com/premium-photo/group-multicultural-young-friends-sitting-grass-by-river-sunset-outdoors-concept-lifestyle-diversity-friendship_592794-1414.jpg" alt="Multicultural friend group on grass"></div>
+                <div class="swiper-slide" id="slide-3"><img src="https://irp.cdn-website.com/6db53688/dms3rep/multi/mascot_topten_lg.jpg" alt="College mascots with athletes"></div>
+                <div class="swiper-slide" id="slide-4"><img src="https://media.istockphoto.com/id/2122148349/photo/writing-an-exam-at-the-university.jpg?s=612x612&w=0&k=20&c=LgVzLcd_cxNDQrolZFFqg7AIQnTd_xBrvdWfr-eVoK8=" alt="Female student writing an exam"></div>
+                <div class="swiper-slide" id="slide-5"><img src="https://t4.ftcdn.net/jpg/04/98/14/49/360_F_498144940_DkzvRAkgBv1ILU6DiDeMZr6vUufPOra4.jpg" alt="University campus"></div>
+                ...
+            </div>
+            <!-- If we need pagination -->
+            <div class="swiper-pagination"></div>
+
+            <!-- If we need navigation buttons -->
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
         </div>
 
     </body>
